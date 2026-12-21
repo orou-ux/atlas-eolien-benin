@@ -1,0 +1,6 @@
+﻿Modele;Classe_IEC;P_nom_kW;Diametre_m;v_in_ms;v_rat_ms;v_out_ms;Usage
+Vestas V150-4.2 MW;IEC IIIB;4200;150;2.5;9.8;22.5;Grands parcs côtiers (Littoral, Ouémé, Mono, Atlantique)
+Siemens SG 3.4-132;IEC IIIB;3400;132;2.5;10.0;25.0;Parcs côtiers à grand rotor
+Nordex N117/2400;IEC III;2400;117;2.5;10.5;20.0;Parcs côtiers raccordés HT
+EWT DW61-900 kW;IEC IIIB;900;61;2.5;10.0;25.0;Zones de transition (Plateau, Couffo)
+Petit Éolien 50 kW;IEC S;50;18;2.0;9.0;25.0;Hybridation PV-Éolien & pompage rural (Centre/Nord)

@@ -1,0 +1,8 @@
+﻿Indicateur;Valeur;Unite;Observation
+Exposant de cisaillement vertical calibré (alpha);0.198;sans unité;Loi de Hellman calibrée sur la façade côtière
+RMSE profil vertical (10–120 m);0.444;m/s;Validation externe sur mât PAC (2024–2025)
+MAE profil vertical (10–120 m);0.385;m/s;Écart moyen < 7 % à 120 m
+Coefficient de corrélation linéaire (R);0.983;sans unité;Forte adéquation physique du profil
+Vitesse moyenne mesurée au mât PAC (120 m);6.07;m/s;Cohérent avec Littoral (5.84 m/s)
+Paramètre de forme Weibull mesuré (120 m);3.11;sans unité;Régularisation du flux en altitude (Ke = 1.38)
+Densité de Puissance Éolienne mesurée (120 m);181.6;W/m²;Référence physique justifiant Option B (162.4 W/m²)

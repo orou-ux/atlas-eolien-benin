@@ -1,0 +1,66 @@
+{
+  "title": "National Wind Energy Atlas of the Republic of Benin (2000-2060)",
+  "title_fr": "Atlas Éolien National de la République du Bénin (2000–2060)",
+  "author": "CHABI GUIYA Orou Séko Idelphonse",
+  "supervision": [
+    "Dr (MC) KOTO N'GOBI Gabin (FAST/UAC)",
+    "Dr DONNOU Venance"
+  ],
+  "institution": "Université d'Abomey-Calavi (UAC) — Master ERSE (12e Promotion)",
+  "crs": "EPSG:4326 (WGS 84)",
+  "spatial_extent": {
+    "lon_min": 0.75,
+    "lon_max": 3.88,
+    "lat_min": 6.15,
+    "lat_max": 12.45
+  },
+  "temporal_reference": "2000-01-01 to 2024-12-31 (3-hourly UTC, 381,885 valid obs., 87.12% completeness)",
+  "ml_model": {
+    "name": "Hybrid Ensemble (50% Random Forest + 50% XGBoost)",
+    "predictors_count": 13,
+    "temporal_test_2020_2024": {
+      "N": 70245,
+      "R2": 0.682,
+      "RMSE_ms": 0.894,
+      "MAE_ms": 0.648,
+      "Bias_ms": 0.012,
+      "IC95_coverage_pct": 94.8
+    }
+  },
+  "vertical_validation": {
+    "site": "Autonomous Port of Cotonou (PAC) 120 m Mast (2024-2025)",
+    "alpha_coastal": 0.198,
+    "RMSE_ms": 0.444,
+    "MAE_ms": 0.385,
+    "R": 0.983,
+    "measured_120m": {
+      "V_ms": 6.07,
+      "Weibull_k": 3.11,
+      "WPD_Wm2": 181.6
+    }
+  },
+  "wpd_harmonization": "Option B — Altitude-dependent Weibull shape k(z) via Justus & Mikhail (1976)",
+  "climate_projections": {
+    "method": "Delta-Change vs 2000-2024",
+    "gcms": [
+      "CNRM-CM6-1",
+      "EC-Earth3",
+      "IPSL-CM6A-LR",
+      "MPI-ESM1-2-HR",
+      "MRI-ESM2-0"
+    ],
+    "scenarios": [
+      "2030 SSP2-4.5 (PONADER)",
+      "2060 SSP2-4.5 (Benin 2060 Alafia)",
+      "2060 SSP5-8.5"
+    ]
+  },
+  "altitudes_m": [
+    10,
+    20,
+    53,
+    86,
+    120,
+    150
+  ]
+}
