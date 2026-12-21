@@ -163,7 +163,7 @@ def simuler_site(lat, lon, z_hub, turbine_key, nb_turbines, pertes_pct, scenario
     p_curve[m_ramp] = p_nom * ((vg[m_ramp] ** 3 - v_in ** 3) / (v_rat ** 3 - v_in ** 3))
     p_curve[(vg >= v_rat) & (vg <= v_out)] = p_nom
 
-    p_moy_kw = float(np.trapz(p_curve * pdf, vg))
+    p_moy_kw = float((np.trapezoid if hasattr(np, 'trapezoid') else np.trapz)(p_curve * pdf, vg))
     aep_1 = (p_moy_kw * (1.0 - pertes_pct / 100.0) * 8760.0) / 1000.0  # MWh/an
     aep_parc = aep_1 * nb_turbines
     fc_net = (aep_1 * 1000.0 / (p_nom * 8760.0)) * 100.0
